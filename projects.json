@@ -1,0 +1,13 @@
+[
+  {
+    "title": "Orbital Bastion",
+    "url": "https://winter38.github.io/orbital-bastion/",
+    "cover": "covers/orbital-bastion.jpg",
+    "kind": "game",
+    "text": {
+      "en": "3D tower defense in space. Grow the road towards the machine Swarm, combine cold, fire and lightning, and hold the base for 20 waves.",
+      "ru": "Космическая 3D-игра в жанре tower defense. Протяни дорогу навстречу Рою машин, сочетай холод, огонь и молнии и удержи базу 20 волн."
+    },
+    "note": { "en": "In Russian for now", "ru": "Пока на русском" }
+  }
+]
