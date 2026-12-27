@@ -22,5 +22,4 @@ main { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 
 /* The newest project takes the whole first row. */
 @media (min-width: 860px) { .card:first-child { grid-column: 1 / -1; flex-direction: row; } .card:first-child .cover { flex: 1 1 62%; } .card:first-child .info { flex: 1 1 38%; justify-content: center; } .card:first-child .go { margin-top: 10px; } }
 .msg { color: var(--dim); }
-footer { margin-top: auto; } footer a { display: inline-block; padding: 10px 0; color: var(--dim); } footer a:hover { color: var(--text); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
