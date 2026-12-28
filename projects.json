@@ -24,8 +24,8 @@
       "ru": ["11 башен, у каждой две специализации", "13 врагов, 4 из них боссы", "3 планеты, у каждой своё правило", "3 командира со своими способностями", "35 приказов и 6 уровней угрозы"]
     },
     "facts": {
-      "en": [["Genre", "Tower defense, roguelite"], ["Setting", "Space, military"], ["Players", "One"], ["One run", "35–40 minutes, can be sped up"], ["Controls", "Mouse and keyboard, or touch"], ["Language", "Russian for now"], ["Progress", "Saved in your browser"]],
-      "ru": [["Жанр", "Tower defense, рогалик"], ["Сеттинг", "Космос, военный"], ["Игроки", "Один"], ["Один забег", "35–40 минут, можно ускорить"], ["Управление", "Мышь и клавиатура или касания"], ["Язык", "Пока только русский"], ["Прогресс", "Хранится в браузере"]]
+      "en": [["Genre", "Tower defense, roguelite"], ["Setting", "Space, military"], ["Players", "One"], ["One run", "35–40 minutes, can be sped up"], ["Controls", "Mouse and keyboard, or touch"], ["Language", "English and Russian"], ["Progress", "Saved in your browser"]],
+      "ru": [["Жанр", "Tower defense, рогалик"], ["Сеттинг", "Космос, военный"], ["Игроки", "Один"], ["Один забег", "35–40 минут, можно ускорить"], ["Управление", "Мышь и клавиатура или касания"], ["Язык", "Английский и русский"], ["Прогресс", "Хранится в браузере"]]
     }
   }
 ]
