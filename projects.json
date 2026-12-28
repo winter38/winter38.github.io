@@ -1,13 +1,31 @@
 [
   {
+    "id": "orbital-bastion",
     "title": "Orbital Bastion",
-    "url": "https://winter38.github.io/orbital-bastion/",
-    "cover": "covers/orbital-bastion.jpg",
     "kind": "game",
-    "text": {
-      "en": "3D tower defense in space. Grow the road towards the machine Swarm, combine cold, fire and lightning, and hold the base for 20 waves.",
-      "ru": "Космическая 3D-игра в жанре tower defense. Протяни дорогу навстречу Рою машин, сочетай холод, огонь и молнии и удержи базу 20 волн."
+    "url": "https://winter38.github.io/orbital-bastion/",
+    "accent": "#ffb03a",
+    "media": "media/orbital-bastion/",
+    "clip": "clip.webm",
+    "pictures": 6,
+    "line": { "en": "Grow the road. Hold the base for 20 waves.", "ru": "Протяни дорогу. Удержи базу 20 волн." },
+    "about": {
+      "en": [
+        "You land on a hostile planet with one base and a machine Swarm on the way. After every wave you choose where the road goes next, so you build the map the enemy walks on.",
+        "Towers work together. Set a frozen enemy on fire and the heat shock deals extra damage. Hit it with something heavy and it shatters. Each wave also brings an order, a rule that stays with you until the end of the run."
+      ],
+      "ru": [
+        "Ты высаживаешься на враждебной планете: у тебя одна база, а навстречу идёт Рой машин. После каждой волны ты решаешь, куда пойдёт дорога, и сам строишь карту, по которой придёт враг.",
+        "Башни усиливают друг друга. Подожги замороженного врага, и он получит Термоудар. Ударь по нему чем-то тяжёлым, и он расколется. А после волны ты выбираешь приказ: правило, которое действует до конца забега."
+      ]
     },
-    "note": { "en": "In Russian for now", "ru": "Пока на русском" }
+    "points": {
+      "en": ["11 towers, each with two specialisations", "13 enemies, 4 of them bosses", "3 planets, each with its own rule", "3 commanders with their own abilities", "35 orders and 6 threat levels"],
+      "ru": ["11 башен, у каждой две специализации", "13 врагов, 4 из них боссы", "3 планеты, у каждой своё правило", "3 командира со своими способностями", "35 приказов и 6 уровней угрозы"]
+    },
+    "facts": {
+      "en": [["Genre", "Tower defense, roguelite"], ["Setting", "Space, military"], ["Players", "One"], ["One run", "35–40 minutes, can be sped up"], ["Controls", "Mouse and keyboard, or touch"], ["Language", "Russian for now"], ["Progress", "Saved in your browser"]],
+      "ru": [["Жанр", "Tower defense, рогалик"], ["Сеттинг", "Космос, военный"], ["Игроки", "Один"], ["Один забег", "35–40 минут, можно ускорить"], ["Управление", "Мышь и клавиатура или касания"], ["Язык", "Пока только русский"], ["Прогресс", "Хранится в браузере"]]
+    }
   }
 ]
