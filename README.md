@@ -21,7 +21,7 @@ All projects under `winter38.github.io` share one `localStorage`, so every proje
 
 ## Statistics
 
-`stats.js` sends events to Google Analytics, only after "Allow" and only on winter38.github.io. The cookie question is switched off for now (`ASK` in `stats.js`), so people can allow it only on `privacy.html` or in the settings of a game. It also counts every visit with Cloudflare Web Analytics, which sets no cookies. The Cloudflare token is the one MoneyTracker uses, because both live on the same host; the report splits visits by path. `privacy.html` says what is collected; update it when that changes.
+`stats.js` sends events to Google Analytics, only on winter38.github.io. While the statistics are being tested it runs without asking (`ASK = false`, `ON = true` in `stats.js`); people can turn it off on `privacy.html` or in the settings of a game. Visitors from the EU have to be asked first, so before sharing the site set `ASK = true` and `ON = false` and update `privacy.html`. It also counts every visit with Cloudflare Web Analytics, which sets no cookies. The Cloudflare token is the one MoneyTracker uses, because both live on the same host; the report splits visits by path. `privacy.html` says what is collected; update it when that changes.
 
 A game adds it with one script tag and sends events through a queue:
 

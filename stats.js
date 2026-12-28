@@ -1,7 +1,8 @@
 /**
  * Statistics and the cookie question for every page and game on winter38.github.io.
  *
- * Google Analytics loads only after "Allow". Until then nothing goes to Google: events wait in memory and are dropped on "No".
+ * Google Analytics starts by itself for now (ON below) and stops for good after "No". With ON = false it loads only after "Allow":
+ * until then nothing goes to Google, events wait in memory and are dropped on "No".
  * Cloudflare Web Analytics counts every visit. It writes nothing into the browser, so it needs no question.
  * A page includes it with <script src="/stats.js" data-game="name" defer></script>. Commands go through a queue that works before this file arrives:
  *   (window.siteStats ??= []).push(['event', 'run_start', { world: 'moon' }]);
@@ -9,8 +10,8 @@
  */
 (() => {
   const ID = 'G-PJTDQ35WXL', HOST = 'winter38.github.io', KEY = 'site.stats', VISITS = '901e597c61f64bdcaee1c45a3a0683fb', DAY = 86400;
-  /** The question is switched off for now. Google Analytics then runs only for people who allow it on privacy.html or in the settings of a game. */
-  const ASK = false;
+  /** ASK: show the cookie question. ON: count without an answer, while the statistics are being tested. For visitors from the EU this must become ASK = true, ON = false; then privacy.html has to change too. */
+  const ASK = false, ON = true;
   if (location.hostname !== HOST) return;
   const tag = document.currentScript, game = tag?.dataset.game ?? 'projects', high = tag?.dataset.place === 'top';
   const TEXT = {
@@ -19,6 +20,7 @@
   };
   let lang = tag?.dataset.lang ?? 'en', answer = null, may = tag?.dataset.ask !== 'wait', loaded = false, waiting = [], box = null;
   try { answer = localStorage.getItem(KEY); } catch { /* storage is off: ask on every visit */ }
+  if (ON && answer === null) answer = 'yes';
 
   window.dataLayer ??= [];
   function gtag() { window.dataLayer.push(arguments); }
@@ -69,7 +71,7 @@
   }
 
   countVisit();
-  const old = window.siteStats ?? []; window.siteStats = { ready: true, push: ([name, ...args]) => run[name]?.(...args) };
+  const old = window.siteStats ?? []; window.siteStats = { ready: true, get answer() { return answer; }, push: ([name, ...args]) => run[name]?.(...args) };
   if (answer === 'yes') load();
   for (const c of old) window.siteStats.push(c);
   show();
